@@ -1,0 +1,5 @@
+# Configuración local del editor / herramientas
+.claude/
+.vscode/
+.DS_Store
+Thumbs.db

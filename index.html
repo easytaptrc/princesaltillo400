@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Prince St. 400 · Prince Fitness Club | El gym más grande de La Laguna</title>
+  <meta name="description" content="Prince Fitness Club St. 400 — el gimnasio más grande y equipado de La Laguna. Más de 200 aparatos, Leg Zone y zona de peso libre. Calzada Saltillo 400 y Gómez Morín, Torreón. Tel. 871 721 9627." />
+  <meta name="theme-color" content="#0a0a0c" />
+  <meta name="format-detection" content="telephone=yes" />
+  <meta property="og:title" content="Prince St. 400 · Prince Fitness Club" />
+  <meta property="og:description" content="El gym más grande de La Laguna. Más de 200 aparatos." />
+  <meta property="og:image" content="assets/img/hero-poster.jpg" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/img/favicon.png" />
+  <link rel="preload" as="image" href="assets/img/logo-prince.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="is-loading">
+
+  <!-- PANTALLA DE CARGA · logo original -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <div class="loader__logo">
+        <img src="assets/img/logo-prince.png" alt="" width="608" height="236" />
+        <span class="loader__shine"></span>
+      </div>
+      <div class="loader__line"><span></span></div>
+      <p class="loader__meta">St. 400 · Torreón</p>
+    </div>
+  </div>
+
+  <!-- NAVEGACIÓN -->
+  <header class="nav" id="nav">
+    <div class="nav__bar">
+      <a href="#inicio" class="nav__logo" aria-label="Prince Fitness Club, ir al inicio">
+        <img src="assets/img/logo-prince.png" alt="Prince Fitness Club" width="608" height="236" />
+      </a>
+      <nav class="nav__menu" id="navMenu" aria-label="Principal">
+        <a href="#club">El club</a>
+        <a href="#zonas">Zonas</a>
+        <a href="#membresias">Membresías</a>
+        <a href="#galeria">Galería</a>
+        <a href="#visitanos">Visítanos</a>
+        <a href="tel:+528717219627" class="btn btn--line nav__cta">871 721 9627</a>
+      </nav>
+      <button class="nav__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO con video real del gym -->
+    <section class="hero" id="inicio">
+      <div class="hero__media">
+        <video class="hero__video" id="heroVideo" autoplay muted loop playsinline preload="auto" poster="assets/img/hero-poster.jpg">
+          <source src="assets/video/hero.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <div class="hero__shade"></div>
+
+      <div class="hero__content wrap">
+        <p class="kicker" data-hero>Prince St. 400 — Torreón, Coahuila</p>
+        <h1 class="hero__title">
+          <span class="mask"><span data-hero>El gym más grande</span></span>
+          <span class="mask"><span data-hero>de La Laguna</span></span>
+        </h1>
+        <p class="hero__lead" data-hero>Más grande. Más fuerte. Más completo.</p>
+        <div class="hero__actions" data-hero>
+          <a href="#membresias" class="btn btn--solid">Ver membresías</a>
+          <a href="#visitanos" class="btn btn--ghost">Cómo llegar</a>
+        </div>
+      </div>
+
+      <div class="hero__stats wrap" data-hero>
+        <div><b data-count="200" data-prefix="+">+200</b><span>Aparatos</span></div>
+        <div><b>Leg Zone</b><span>Área exclusiva de pierna</span></div>
+        <div><b data-count="3300" data-prefix="+">+3,300</b><span>Comunidad</span></div>
+      </div>
+    </section>
+
+    <!-- EL CLUB -->
+    <section class="club section" id="club">
+      <div class="wrap club__grid">
+        <div class="club__text">
+          <p class="kicker reveal">El club</p>
+          <h2 class="h2 reveal">Renovamos todo para que entrenes <em>sin límites.</em></h2>
+          <p class="body reveal">Prince Fitness Club St. 400 es el gimnasio más equipado de La Laguna: un espacio amplio, iluminado y diseñado para llevar tus resultados al siguiente nivel. Equipos de marcas profesionales, áreas dedicadas para cada objetivo y una comunidad que entrena en serio.</p>
+          <dl class="facts reveal">
+            <div><dt>Equipo</dt><dd>Más de 200 aparatos</dd></div>
+            <div><dt>Marcas</dt><dd>Cybex · Hammer Strength · Life Fitness · Icarian</dd></div>
+            <div><dt>Ubicación</dt><dd>Calzada Saltillo 400</dd></div>
+          </dl>
+        </div>
+        <figure class="club__img img-reveal">
+          <img src="assets/img/prince-neon.jpg" alt="Letrero PRINCE en luz neón sobre el área de entrenamiento" loading="lazy" width="900" height="1125" />
+        </figure>
+      </div>
+    </section>
+
+    <!-- PANORÁMICA -->
+    <section class="pano" aria-label="Vista del gimnasio">
+      <div class="pano__img" data-parallax="0.12">
+        <img src="assets/img/mezzanine.jpg" alt="Vista panorámica del gimnasio con mezzanine iluminado en azul" loading="lazy" width="1080" height="600" />
+      </div>
+      <div class="pano__text wrap">
+        <p class="pano__num reveal"><span data-count="200" data-prefix="+">+200</span></p>
+        <p class="pano__caption reveal">aparatos en un solo lugar</p>
+      </div>
+    </section>
+
+    <!-- ZONAS -->
+    <section class="zones section" id="zonas">
+      <div class="wrap">
+        <header class="head">
+          <p class="kicker reveal">Instalaciones</p>
+          <h2 class="h2 reveal">Cada zona, pensada para tu objetivo.</h2>
+        </header>
+
+        <div class="zones__list">
+          <article class="zone reveal">
+            <figure class="zone__img"><img src="assets/img/leg-zone.jpg" alt="Entrada a la Leg Zone" loading="lazy" width="900" height="1125" /></figure>
+            <div class="zone__info">
+              <span class="zone__n">01</span>
+              <h3>Leg Zone</h3>
+              <p>Un área completa dedicada a pierna y glúteo, con prensas, hack, sentadilla y más.</p>
+            </div>
+          </article>
+          <article class="zone reveal">
+            <figure class="zone__img"><img src="assets/img/mancuernas.jpg" alt="Racks de mancuernas" loading="lazy" width="900" height="1125" /></figure>
+            <div class="zone__info">
+              <span class="zone__n">02</span>
+              <h3>Peso libre</h3>
+              <p>Cientos de mancuernas, barras y discos para que nunca esperes turno.</p>
+            </div>
+          </article>
+          <article class="zone reveal">
+            <figure class="zone__img"><img src="assets/img/zona-neon.jpg" alt="Zona de máquinas con iluminación neón" loading="lazy" width="900" height="1125" /></figure>
+            <div class="zone__info">
+              <span class="zone__n">03</span>
+              <h3>Máquinas</h3>
+              <p>Equipo de fuerza Cybex, Hammer Strength, Life Fitness e Icarian para cada grupo muscular.</p>
+            </div>
+          </article>
+          <article class="zone reveal">
+            <figure class="zone__img"><img src="assets/img/pista-azul.jpg" alt="Pista azul de entrenamiento funcional" loading="lazy" width="900" height="1125" /></figure>
+            <div class="zone__info">
+              <span class="zone__n">04</span>
+              <h3>Funcional y cardio</h3>
+              <p>Pista de pasto sintético y una amplia zona de caminadoras y escaladoras.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- MEMBRESÍAS -->
+    <section class="plans section" id="membresias">
+      <div class="wrap">
+        <header class="head head--center">
+          <p class="kicker reveal">Membresías</p>
+          <h2 class="h2 reveal">La rompimos.</h2>
+          <p class="body reveal">Antes <s class="strike">$895</s>. Ahora entrena en el gym más grande de La Laguna desde:</p>
+        </header>
+
+        <div class="plans__grid">
+          <article class="plan reveal">
+            <p class="plan__name">Mujeres</p>
+            <p class="plan__price"><sup>$</sup><span data-count="495">495</span><small>/mes</small></p>
+            <ul>
+              <li>Acceso a todas las zonas</li>
+              <li>Más de 200 aparatos</li>
+              <li>Leg Zone</li>
+            </ul>
+            <a href="tel:+528717219627" class="btn btn--solid btn--full">Inscribirme</a>
+          </article>
+          <article class="plan reveal">
+            <p class="plan__name">Hombres</p>
+            <p class="plan__price"><sup>$</sup><span data-count="595">595</span><small>/mes</small></p>
+            <ul>
+              <li>Acceso a todas las zonas</li>
+              <li>Más de 200 aparatos</li>
+              <li>Leg Zone</li>
+            </ul>
+            <a href="tel:+528717219627" class="btn btn--line btn--full">Inscribirme</a>
+          </article>
+        </div>
+        <p class="fine reveal">Precio para menores de 30 años con pago automatizado. Aplican restricciones. Pregunta en recepción por más promociones.</p>
+      </div>
+    </section>
+
+    <!-- GALERÍA -->
+    <section class="gallery section" id="galeria">
+      <div class="wrap">
+        <header class="head head--split">
+          <div>
+            <p class="kicker reveal">Galería</p>
+            <h2 class="h2 reveal">I <span class="heart">♥</span> Prince.</h2>
+          </div>
+          <a href="https://www.instagram.com/princesaltillo400/" target="_blank" rel="noopener" class="link reveal">@princesaltillo400 <span aria-hidden="true">↗</span></a>
+        </header>
+
+        <div class="gallery__grid">
+          <button class="g g--wide reveal" type="button"><img src="assets/img/piso-principal.jpg" alt="Piso principal del gimnasio" loading="lazy" width="1080" height="600" /></button>
+          <button class="g reveal" type="button"><img src="assets/img/i-love-prince.jpg" alt="Letrero I love Prince" loading="lazy" width="900" height="1125" /></button>
+          <button class="g reveal" type="button"><img src="assets/img/leg-zone-pasillo.jpg" alt="Pasillo de la Leg Zone" loading="lazy" width="900" height="1125" /></button>
+          <button class="g reveal" type="button"><img src="assets/img/espejos-led.jpg" alt="Espejos con iluminación LED" loading="lazy" width="900" height="1125" /></button>
+          <button class="g g--wide reveal" type="button"><img src="assets/img/mezzanine-escalera.jpg" alt="Mezzanine y escaleras del gimnasio" loading="lazy" width="1080" height="600" /></button>
+          <button class="g g--wide reveal" type="button"><img src="assets/img/carril-azul.jpg" alt="Carril azul iluminado entre máquinas" loading="lazy" width="1080" height="600" /></button>
+          <button class="g g--wide reveal" type="button"><img src="assets/img/cardio.jpg" alt="Zona de cardio en el mezzanine" loading="lazy" width="1080" height="600" /></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+      <div class="cta__img" data-parallax="0.1">
+        <img src="assets/img/prince-letrero.jpg" alt="" loading="lazy" width="1080" height="600" />
+      </div>
+      <div class="cta__inner wrap">
+        <h2 class="h2 reveal">¿Listo para entrenar en serio?</h2>
+        <p class="body reveal">Te estamos esperando. Ven a conocer las instalaciones.</p>
+        <div class="cta__actions reveal">
+          <a href="tel:+528717219627" class="btn btn--solid">Llamar ahora</a>
+          <a href="https://www.instagram.com/princesaltillo400/" target="_blank" rel="noopener" class="btn btn--ghost">Instagram</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISÍTANOS -->
+    <section class="visit section" id="visitanos">
+      <div class="wrap visit__grid">
+        <div>
+          <p class="kicker reveal">Visítanos</p>
+          <h2 class="h2 reveal">Calzada Saltillo 400.</h2>
+          <ul class="contact reveal">
+            <li>
+              <span>Dirección</span>
+              <p>Calzada Saltillo 400 y Gómez Morín<br />A un lado de La Piñita · Torreón, Coah.</p>
+            </li>
+            <li>
+              <span>Teléfono</span>
+              <p><a href="tel:+528717219627">871 721 9627</a></p>
+            </li>
+            <li>
+              <span>Instagram</span>
+              <p><a href="https://www.instagram.com/princesaltillo400/" target="_blank" rel="noopener">@princesaltillo400</a></p>
+            </li>
+            <li>
+              <span>Horarios</span>
+              <p>Consúltalos por teléfono o Instagram.</p>
+            </li>
+          </ul>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Calzada+Saltillo+400+y+G%C3%B3mez+Mor%C3%ADn+Torre%C3%B3n+Coahuila" target="_blank" rel="noopener" class="btn btn--line reveal">Abrir en Google Maps</a>
+        </div>
+        <div class="map reveal">
+          <iframe title="Mapa de Prince St. 400" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Calzada+Saltillo+400+y+G%C3%B3mez+Mor%C3%ADn,+Torre%C3%B3n,+Coahuila&amp;output=embed"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <img class="footer__logo" src="assets/img/logo-prince.png" alt="Prince Fitness Club" width="608" height="236" loading="lazy" />
+      <p class="footer__tag">Haciendo más fuerte a La Laguna.</p>
+      <nav class="footer__links" aria-label="Contacto">
+        <a href="tel:+528717219627">871 721 9627</a>
+        <a href="https://www.instagram.com/princesaltillo400/" target="_blank" rel="noopener">Instagram</a>
+        <a href="#visitanos">Ubicación</a>
+      </nav>
+      <p class="footer__copy">© <span id="year">2026</span> Prince St. 400 · Prince Fitness Club®</p>
+    </div>
+  </footer>
+
+  <!-- Botón flotante de llamada -->
+  <a href="tel:+528717219627" class="fab" aria-label="Llamar a Prince St. 400">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+  </a>
+
+  <!-- Visor de fotos -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto ampliada" hidden>
+    <button class="lightbox__close" type="button" aria-label="Cerrar">×</button>
+    <img alt="" />
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
